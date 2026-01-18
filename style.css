@@ -1,0 +1,16 @@
+
+body{font-family:Arial;background:#f4f4f4;padding:20px}
+#app{background:white;padding:20px;border-radius:10px;max-width:800px;margin:auto}
+#question{word-wrap:break-word;overflow-wrap:anywhere;white-space:normal;line-height:1.4}
+.option{padding:10px;margin:8px 0;border:1px solid #ccc;cursor:pointer;
+  word-wrap:break-word;overflow-wrap:anywhere;white-space:normal}
+.option:hover{background:#eee}
+.correct{background:#b6f5b6}
+.wrong{background:#f5b6b6}
+button{margin:5px;padding:8px 12px}
+#result{margin-top:15px;font-weight:bold}
+@media (max-width:600px){
+  #app{padding:12px}
+  .option{font-size:14px}
+  #question{font-size:16px}
+}
